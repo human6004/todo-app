@@ -3,6 +3,8 @@ dist
 .env
 *.local
 .DS_Store
+.claude
+*.tsbuildinfo
 
 # Prisma local SQLite DB
 server/prisma/dev.db
